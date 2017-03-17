@@ -1,14 +1,14 @@
 # Commands & Permissions
 
-*For examples see [Common workflow](https://ore.spongepowered.org/RandomByte/Holograms/pages/Common%20workflow).*
+*For examples see [Common workflow]().*
 
 Command | Alias | Permission | Description
 --- | --- | --- | ---
-`/holograms create <text>` | | | Creates a one line Hologram with specified text. The text can be formatted [as described here](https://github.com/randombyte-developer/kosp/blob/master/InstructionsForPluginUsers.md#texts)(only colors and styles ofc).
-`/holograms createMultiLine <numberOfLines>` | cml | | Creates the specified amount of Holograms which creates the effect of a multiline-Hologram.
-`/holograms createMultiLine <text> ` | cml | | Creates a multiline Hologram. Each line can be separated by a `%`-symbol.
-`/holograms list [maxDistance]` | | | Lists nearby Holograms in specified distance or otherwise in a radius of 10 blocks.
-`/holograms` | | | Shortcut for `/holograms list`, doesn't accept `maxDistance`.
+`/holograms create <text>` | | `holograms.create` | Creates a single line Hologram with the specified text. The text can be formatted [as described here](https://github.com/randombyte-developer/kosp/blob/master/InstructionsForPluginUsers.md#texts)(only colors and styles of course).
+`/holograms createMultiLine <verticalSpace> <numberOfLines>` | `/holograms cml ...` | `holograms.createMultiLine` | Creates the specified amount of Holograms which creates the effect of a multiline-Hologram. The Holograms are placed in the specified vertical distance to each other(recommended: `0.3`).
+`/holograms createMultiLine <verticalSpace> <text> ` | `/holograms cml ...` | `holograms.createMultiLine` | Creates a multiline Hologram(same as above). Instead of giving the amount of lines, here you separated each line by a `%`-symbol. Example: `/holograms cml 0.3 Line1%Line2%Line3`
+`/holograms list [maxDistance]` | | `holograms.list` | Lists nearby Holograms in specified distance or otherwise in a radius of 10 blocks.
+`/holograms` | | `holograms.list` | Shortcut for `/holograms list`, doesn't accept `maxDistance`.
 
 ## Text buttons
 When executing `/holograms list` or only `/holograms` you see a list of the nearby Holograms and buttons next to them.
