@@ -1,6 +1,6 @@
 # Commands & Permissions
 
-*For examples see [Common workflow]().*
+*For examples see [Common workflow](https://github.com/randombyte-developer/holograms/wiki/Common-workflow).*
 
 Command | Alias | Permission | Description
 --- | --- | --- | ---
@@ -19,5 +19,5 @@ Text button | Meaning
 `[CP]` | Copies Hologram to player's feet
 `[MV]` | Moves Hologram to player's feet
 `[ST]` | Sets the text of the Hologram from the ingame chat. First teleport yourself with the `[TP]` button to the Hologram as the `[ST]` button sets the text to the closest Hologram.
-`[TTF]` | Sets the text from the `config/holograms/input.txt`-file to the Hologram, every formatting that can be used for the create commands is available for use in the input file.
+`[TFF]` | Sets the text from the `config/holograms/input.txt`-file to the Hologram, every formatting that can be used for the create commands is available for use in the input file.
 `[DEL]` | Deletes the Hologram
