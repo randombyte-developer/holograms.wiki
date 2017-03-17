@@ -1,6 +1,6 @@
 # Common workflow
 
-Please read the list of available [Commands]() before.
+Please read the list of available [Commands](https://github.com/randombyte-developer/holograms/wiki/Commands-&-Permissions) before.
 
 ## Creating Holograms
 1. Place your character's feet where the Hologram should spawn.
