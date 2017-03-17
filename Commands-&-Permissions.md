@@ -15,9 +15,9 @@ When executing `/holograms list` or only `/holograms` you see a list of the near
 
 Text button | Permission | Meaning
 --- | --- | ---
-`[TP]` | `holograms.teleport` | Teleports player to Hologram
-`[CP]` | `holograms.copy` | Copies Hologram to player's feet
-`[MV]` | `holograms.move` | Moves Hologram to player's feet
+`[TP]` | `holograms.teleport` | Teleports the player to the Hologram
+`[CP]` | `holograms.copy` | Copies the Hologram to the player's feet
+`[MV]` | `holograms.move` | Moves the Hologram to the player's feet
 `[ST]` | `holograms.setText` | Sets the text of the Hologram from the ingame chat. First teleport yourself with the `[TP]` button to the Hologram as the `[ST]` button sets the text to the closest Hologram.
 `[TFF]` | `holograms.setTextFromFile` | Sets the text from the `config/holograms/input.txt`-file to the Hologram, every formatting that can be used for the create commands is available for use in the input file.
 `[DEL]` | `holograms.delete` | Deletes the Hologram
