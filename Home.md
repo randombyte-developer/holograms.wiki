@@ -1,0 +1,9 @@
+# Holograms
+## Admins
+- [Commands & Permissions]()
+- [Common workflow]()
+
+[Join my Discord server](https://discord.gg/YrecCft) for asking questions and getting fast support.
+
+## Plugin developers
+This plugin has an API to easily create and manage Holograms by another plugin. [Here are instructions how to use the API](https://github.com/randombyte-developer/holograms/blob/master/README.md).
